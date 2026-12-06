@@ -501,40 +501,30 @@ p{text-wrap:pretty;}
       <article class="project reveal">
         <div class="project-grid">
           <div class="project-body">
-            <span class="project-tag">Live SaaS · AI Search</span>
+            <span class="project-tag">Product · AI Search</span>
             <div>
               <h3>Shensuo — AI Brand Narrative Monitoring</h3>
-              <p class="project-status">// shensuo.ai · founder &amp; builder · in production</p>
+              <p class="project-status">// shensuo.ai · founder &amp; builder · self-hosted product + paid agency installs</p>
             </div>
-            <p class="project-desc">A full SaaS platform that tracks how AI models describe a brand — not just whether they mention it. It fires buyer-intent prompt sets at multiple LLMs, then parses each answer for brand presence, factual accuracy, competitor mentions, citations, and sentiment, and scores the gap between mention volume and the underlying narrative.</p>
+            <p class="project-desc">A brand-monitoring product that tracks how AI models describe a brand — not just whether they mention it. It fires buyer-intent prompt sets at multiple LLMs, then parses each answer for brand presence, factual accuracy, competitor mentions, citations, and sentiment, and scores the gap between mention volume and the underlying narrative.</p>
             <ul class="project-points">
-              <li>Multi-engine prompt pipeline across GPT-class, Gemini, and Perplexity</li>
-              <li>Severity scoring that flags high-mention / negative-narrative gaps</li>
-              <li>Full SaaS: auth, dashboards, alerting, Stripe billing, live deploy</li>
+              <li>Multi-engine prompt pipeline across ChatGPT, Gemini, Perplexity, and Claude</li>
+              <li>Brand Story report: presence, positioning, sentiment, competitive share, and coverage scores with recommended fixes</li>
+              <li>Packaged as a one-command Docker install (SQLite or Postgres, scheduled scans, white-label branding), sold as a free download plus done-for-you agency installs</li>
             </ul>
             <div class="project-stack">
-              <span class="chip">Flask</span><span class="chip">Supabase</span><span class="chip">LLM APIs</span><span class="chip">Stripe</span><span class="chip">GCP / Firebase</span>
+              <span class="chip">Flask</span><span class="chip">Docker</span><span class="chip">SQLite / Postgres</span><span class="chip">LLM APIs</span><span class="chip">Stripe</span><span class="chip">GCP / Firebase</span>
             </div>
             <div class="project-links">
               <a class="project-link" href="https://shensuo.ai" target="_blank" rel="noopener">Visit shensuo.ai
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+              <a class="project-link" href="https://shensuo.ai/download/" target="_blank" rel="noopener">Free download
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
             </div>
           </div>
-          <div class="project-figure">
-            <div class="mock" aria-hidden="true">
-              <div class="mock-bar"><i></i><i></i><i></i><span>app.shensuo.ai</span></div>
-              <div class="mock-body">
-                <div class="mock-kpi">
-                  <div class="kpi"><b>82%</b><small>MENTION RATE</small></div>
-                  <div class="kpi"><b>−0.4</b><small>SENTIMENT</small></div>
-                  <div class="kpi"><b>S3</b><small>GAP SEVERITY</small></div>
-                </div>
-                <div class="mock-row"><span style="width:64px">GPT</span><span class="bar a"></span></div>
-                <div class="mock-row"><span style="width:64px">Gemini</span><span class="bar c"></span></div>
-                <div class="mock-row"><span style="width:64px">Pplx</span><span class="bar b"></span></div>
-                <div class="mock-row"><span style="width:64px">Comp.</span><span class="bar d"></span></div>
-              </div>
-            </div>
+          <div class="project-figure project-figure--shots">
+            <video src="assets/shensuo-demo.mp4" poster="assets/shensuo-dashboard.png" autoplay muted loop playsinline controls preload="metadata" aria-label="Demo: a self-hosted install tracking a sample brand (Notion) across ChatGPT and Gemini: dashboard, prompts, scan results, a prompt run, and the Brand Story report" style="width:100%;border:1px solid var(--color-border-strong);border-radius:var(--radius-md);box-shadow:var(--shadow-md);display:block;"></video>
+            <img class="shot-second" src="assets/shensuo-brand-story.png" alt="Brand Story report for a sample brand: overall score 90, with presence, positioning, sentiment, competitive share and coverage scores" loading="lazy" />
           </div>
         </div>
       </article>
